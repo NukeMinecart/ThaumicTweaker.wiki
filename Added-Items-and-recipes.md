@@ -1,4 +1,3 @@
-# Added Items and recipes
 
 ## Added Items
 * Greatwood Stick
