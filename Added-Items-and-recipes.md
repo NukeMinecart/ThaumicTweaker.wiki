@@ -1,7 +1,10 @@
 # Added Items and recipes
 
 ## Added Items
-*Greatwood Stick
+* Greatwood Stick
+
+***
+
 ## Added Recipes
-*Ghast tear
-*Totem of Undying
+* Ghast tear
+* Totem of Undying
