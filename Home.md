@@ -1,1 +1,1 @@
-# Welcome to the ThaumicTweaker Wiki!
+# ThaumicTweaker Wiki
